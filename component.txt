@@ -1,0 +1,25 @@
+PROJECT: Ultrasonic Distance Measurement System
+
+COMPONENTS REQUIRED:
+1. Arduino Uno
+2. HC-SR04 Ultrasonic Sensor
+3. Breadboard
+4. Jumper Wires
+5. USB Cable
+
+PIN CONNECTIONS:
+VCC  - 5V
+GND  - GND
+TRIG - Digital Pin 10
+ECHO - Digital Pin 11
+
+PHYSICS CONCEPTS:
+1. Ultrasonic Waves
+2. Echo Principle
+3. Reflection of Sound
+
+APPLICATIONS:
+1. Obstacle Detection
+2. Smart Parking
+3. Robotics
+4. Distance Measurement
